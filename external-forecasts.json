@@ -112,11 +112,15 @@
         [
           1795984858316,
           0.2763
+        ],
+        [
+          1796092342429,
+          0.2765
         ]
       ],
-      "p": 0.2763,
+      "p": 0.2765,
       "bettors": 1050,
-      "volume": 635074,
+      "volume": 635083,
       "close_time": "2030-01-01T04:59:00.000Z",
       "close_ms": 1893473940000,
       "condition": null
@@ -241,11 +245,15 @@
         [
           1796028042055,
           0.29
+        ],
+        [
+          1796092342429,
+          0.2965
         ]
       ],
-      "p": 0.29,
+      "p": 0.2965,
       "bettors": 369,
-      "volume": 112760,
+      "volume": 112772,
       "close_time": "2028-01-01T04:59:00.000Z",
       "close_ms": 1830315540000,
       "condition": null
@@ -353,6 +361,10 @@
         ],
         [
           1795984858316,
+          0.0251
+        ],
+        [
+          1796092342429,
           0.0251
         ]
       ],
@@ -466,6 +478,10 @@
         ],
         [
           1795984858316,
+          0.2741
+        ],
+        [
+          1796092342429,
           0.2741
         ]
       ],
@@ -584,11 +600,15 @@
         [
           1795984858316,
           0.9553
+        ],
+        [
+          1796092342429,
+          0.97
         ]
       ],
-      "p": 0.9553,
+      "p": 0.97,
       "bettors": 378,
-      "volume": 226816,
+      "volume": 227066,
       "close_time": "2030-01-01T04:59:00.000Z",
       "close_ms": 1893473940000,
       "condition": null
@@ -696,6 +716,10 @@
         ],
         [
           1795984858316,
+          0.0813
+        ],
+        [
+          1796092342429,
           0.0813
         ]
       ],
@@ -821,6 +845,10 @@
         ],
         [
           1795984858316,
+          0.948
+        ],
+        [
+          1796092342429,
           0.948
         ]
       ],
@@ -1437,17 +1465,28 @@
       "first_p": 0.01,
       "first_t": "2026-11-30T08:40:42.055Z",
       "crowd_brier": 0.0001
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2026-12-01T02:32:22.429Z",
+      "crowd_brier": 0.0001
     }
   ],
   "crowd": {
     "source": "Manifold Markets (play-money prediction market)",
     "tracked": 7,
-    "resolved": 55,
-    "hits": 55,
+    "resolved": 56,
+    "hits": 56,
     "brier": 0.0001,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2026-11-30T08:40:42.055Z",
+  "generated_at": "2026-12-01T02:32:22.429Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }
