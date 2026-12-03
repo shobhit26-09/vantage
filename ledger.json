@@ -3036,7 +3036,10 @@
         "baseline": 10945.5,
         "forecastAbove": false
       },
-      "status": "open"
+      "status": "hit",
+      "actual": "7-day total 10,221 vs 4-week average 10,946",
+      "resolved_at": "2026-12-03T07:47:41.632Z",
+      "brier": 0.04
     },
     {
       "id": "geopolitics-gaza-2026-11-25",
@@ -3079,7 +3082,10 @@
         "baseline": 43239.5,
         "forecastAbove": false
       },
-      "status": "open"
+      "status": "hit",
+      "actual": "7-day total 33,185 vs 4-week average 43,240",
+      "resolved_at": "2026-12-03T07:47:41.632Z",
+      "brier": 0.0595
     },
     {
       "id": "markets-btc-usd-2026-11-26",
@@ -3516,7 +3522,93 @@
         "med": 0.04791151515424428
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-ukraine-2026-12-03",
+      "engine": "geopolitics",
+      "target": "ukraine",
+      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
+      "p": 0.864,
+      "p_raw": 0.824,
+      "adjust": {
+        "state": "warming",
+        "n": 6,
+        "obsRate": 1,
+        "delta": 0.041
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          13467,
+          12711,
+          12909,
+          12386,
+          12118,
+          12274,
+          11795,
+          11198,
+          11063,
+          12211,
+          11595,
+          10880,
+          10087,
+          10502,
+          10477,
+          10221
+        ],
+        "note": "Momentum conditioning: 17 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 10486.5,
+        "forecastAbove": false
+      },
+      "status": "open"
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-03",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
+      "p": 0.811,
+      "p_raw": 0.786,
+      "adjust": {
+        "state": "warming",
+        "n": 8,
+        "obsRate": 0.875,
+        "delta": 0.026
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          52843,
+          42016,
+          42407,
+          42464,
+          63669,
+          69440,
+          64959,
+          68052,
+          53392,
+          40260,
+          56590,
+          41410,
+          40302,
+          34873,
+          31823,
+          33185
+        ],
+        "note": "Momentum conditioning: 14 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 37102,
+        "forecastAbove": false
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-02T02:59:26.922Z"
+  "updated_at": "2026-12-03T07:47:41.632Z"
 }

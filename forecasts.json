@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T02:59:26.922Z",
+  "generated_at": "2026-12-03T07:47:41.632Z",
   "stats": {
     "open": 12,
-    "resolved": 40,
-    "hits": 30,
-    "hitRate": 0.75,
-    "brier": 0.2306
+    "resolved": 42,
+    "hits": 32,
+    "hitRate": 0.762,
+    "brier": 0.222
   },
   "learning": {
     "markets": {
@@ -25,11 +25,11 @@
       "state": "warming"
     },
     "geopolitics": {
-      "n": 6,
-      "hits": 5,
-      "hitRate": 0.833,
-      "brierMean": 0.1407,
-      "avgAbsDelta": 0,
+      "n": 8,
+      "hits": 7,
+      "hitRate": 0.875,
+      "brierMean": 0.1179,
+      "avgAbsDelta": 0.003,
       "state": "warming"
     }
   },
@@ -422,92 +422,6 @@
       "status": "open"
     },
     {
-      "id": "geopolitics-ukraine-2026-11-25",
-      "engine": "geopolitics",
-      "target": "ukraine",
-      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
-      "p": 0.8,
-      "p_raw": 0.8,
-      "adjust": {
-        "state": "cold-start",
-        "n": 4,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1795596577808,
-      "deadline": 1796201377808,
-      "evidence": {
-        "series": [
-          12907,
-          13301,
-          12743,
-          12983,
-          12319,
-          12081,
-          12435,
-          11707,
-          11330,
-          10854,
-          11872,
-          12215,
-          11016,
-          9838,
-          10713,
-          10402
-        ],
-        "note": "Momentum conditioning: 15 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-24T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 10945.5,
-        "forecastAbove": false
-      },
-      "status": "open"
-    },
-    {
-      "id": "geopolitics-gaza-2026-11-25",
-      "engine": "geopolitics",
-      "target": "gaza",
-      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
-      "p": 0.756,
-      "p_raw": 0.733,
-      "adjust": {
-        "state": "warming",
-        "n": 6,
-        "obsRate": 0.833,
-        "delta": 0.023
-      },
-      "created": 1795596577808,
-      "deadline": 1796201377808,
-      "evidence": {
-        "series": [
-          49239,
-          51862,
-          42858,
-          42780,
-          41283,
-          56772,
-          74720,
-          65032,
-          57819,
-          66096,
-          40900,
-          50704,
-          47037,
-          41017,
-          34200,
-          32810
-        ],
-        "note": "Momentum conditioning: 15 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-24T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 43239.5,
-        "forecastAbove": false
-      },
-      "status": "open"
-    },
-    {
       "id": "markets-usd-inr-2026-12-01",
       "engine": "markets",
       "target": "usd-inr",
@@ -764,6 +678,92 @@
         "med": 0.04791151515424428
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-ukraine-2026-12-03",
+      "engine": "geopolitics",
+      "target": "ukraine",
+      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
+      "p": 0.864,
+      "p_raw": 0.824,
+      "adjust": {
+        "state": "warming",
+        "n": 6,
+        "obsRate": 1,
+        "delta": 0.041
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          13467,
+          12711,
+          12909,
+          12386,
+          12118,
+          12274,
+          11795,
+          11198,
+          11063,
+          12211,
+          11595,
+          10880,
+          10087,
+          10502,
+          10477,
+          10221
+        ],
+        "note": "Momentum conditioning: 17 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 10486.5,
+        "forecastAbove": false
+      },
+      "status": "open"
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-03",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
+      "p": 0.811,
+      "p_raw": 0.786,
+      "adjust": {
+        "state": "warming",
+        "n": 8,
+        "obsRate": 0.875,
+        "delta": 0.026
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          52843,
+          42016,
+          42407,
+          42464,
+          63669,
+          69440,
+          64959,
+          68052,
+          53392,
+          40260,
+          56590,
+          41410,
+          40302,
+          34873,
+          31823,
+          33185
+        ],
+        "note": "Momentum conditioning: 14 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 37102,
+        "forecastAbove": false
+      },
+      "status": "open"
     }
   ],
   "resolved": [
@@ -944,6 +944,98 @@
       "actual": "realized 5-day vol 2.0% vs median 3.7%",
       "resolved_at": "2026-12-02T02:59:26.922Z",
       "brier": 0.4529
+    },
+    {
+      "id": "geopolitics-gaza-2026-11-25",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
+      "p": 0.756,
+      "p_raw": 0.733,
+      "adjust": {
+        "state": "warming",
+        "n": 6,
+        "obsRate": 0.833,
+        "delta": 0.023
+      },
+      "created": 1795596577808,
+      "deadline": 1796201377808,
+      "evidence": {
+        "series": [
+          49239,
+          51862,
+          42858,
+          42780,
+          41283,
+          56772,
+          74720,
+          65032,
+          57819,
+          66096,
+          40900,
+          50704,
+          47037,
+          41017,
+          34200,
+          32810
+        ],
+        "note": "Momentum conditioning: 15 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-11-24T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 43239.5,
+        "forecastAbove": false
+      },
+      "status": "hit",
+      "actual": "7-day total 33,185 vs 4-week average 43,240",
+      "resolved_at": "2026-12-03T07:47:41.632Z",
+      "brier": 0.0595
+    },
+    {
+      "id": "geopolitics-ukraine-2026-11-25",
+      "engine": "geopolitics",
+      "target": "ukraine",
+      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
+      "p": 0.8,
+      "p_raw": 0.8,
+      "adjust": {
+        "state": "cold-start",
+        "n": 4,
+        "obsRate": null,
+        "delta": 0
+      },
+      "created": 1795596577808,
+      "deadline": 1796201377808,
+      "evidence": {
+        "series": [
+          12907,
+          13301,
+          12743,
+          12983,
+          12319,
+          12081,
+          12435,
+          11707,
+          11330,
+          10854,
+          11872,
+          12215,
+          11016,
+          9838,
+          10713,
+          10402
+        ],
+        "note": "Momentum conditioning: 15 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-11-24T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 10945.5,
+        "forecastAbove": false
+      },
+      "status": "hit",
+      "actual": "7-day total 10,221 vs 4-week average 10,946",
+      "resolved_at": "2026-12-03T07:47:41.632Z",
+      "brier": 0.04
     },
     {
       "id": "tech-npm-openai-2026-11-24",
@@ -3374,184 +3466,6 @@
       "actual": "realized 5-day vol 0.1% vs median 0.6%",
       "resolved_at": "2026-11-05T20:04:55.759Z",
       "brier": 0.2116
-    },
-    {
-      "id": "markets-eth-usd-2026-10-31",
-      "engine": "markets",
-      "target": "eth-usd",
-      "claim": "5-day realized volatility of Ether (ETH/USD) above its 1-year median",
-      "p": 0.462,
-      "p_raw": 0.462,
-      "adjust": {
-        "state": "cold-start",
-        "n": 0,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1793466497761,
-      "deadline": 1793898497761,
-      "evidence": {
-        "series": [
-          0.0386,
-          0.0655,
-          0.0671,
-          0.0644,
-          0.0589,
-          0.0585,
-          0.0313,
-          0.023,
-          0.023,
-          0.0406,
-          0.0386,
-          0.045,
-          0.0468,
-          0.0705,
-          0.0588,
-          0.0613,
-          0.0906,
-          0.0904,
-          0.0577,
-          0.0617,
-          0.0706,
-          0.0612,
-          0.0613,
-          0.0613,
-          0.0263,
-          0.0263,
-          0.0041,
-          0.0055,
-          0.0061,
-          0.0106,
-          0.0183,
-          0.0202,
-          0.024,
-          0.0261,
-          0.0254,
-          0.0535,
-          0.0581,
-          0.052,
-          0.0576,
-          0.0637,
-          0.0567,
-          0.0494,
-          0.059,
-          0.0593,
-          0.0552,
-          0.0442,
-          0.0344,
-          0.0163,
-          0.0234,
-          0.0221,
-          0.0455,
-          0.0452,
-          0.0463,
-          0.0379,
-          0.0308,
-          0.0219,
-          0.0231,
-          0.0512,
-          0.0513,
-          0.0523
-        ],
-        "note": "Empirical conditioning on the current volatility regime (20-day vol in the low tercile of the past year; 91 comparable periods). Sparkline: 5-day realized vol, 60 days.",
-        "asof": "2026-10-31T00:00:00.000Z"
-      },
-      "frozen": {
-        "med": 0.047635428822595534
-      },
-      "status": "hit",
-      "actual": "realized 5-day vol 11.0% vs median 4.8%",
-      "resolved_at": "2026-11-05T20:04:55.759Z",
-      "brier": 0.2894
-    },
-    {
-      "id": "markets-btc-usd-2026-10-31",
-      "engine": "markets",
-      "target": "btc-usd",
-      "claim": "5-day realized volatility of Bitcoin (BTC/USD) above its 1-year median",
-      "p": 0.44,
-      "p_raw": 0.44,
-      "adjust": {
-        "state": "cold-start",
-        "n": 0,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1793466497761,
-      "deadline": 1793898497761,
-      "evidence": {
-        "series": [
-          0.0231,
-          0.0571,
-          0.0623,
-          0.0618,
-          0.0575,
-          0.0619,
-          0.0249,
-          0.0193,
-          0.0253,
-          0.0271,
-          0.0262,
-          0.0259,
-          0.0342,
-          0.0438,
-          0.0434,
-          0.0436,
-          0.0733,
-          0.0728,
-          0.0546,
-          0.0728,
-          0.076,
-          0.0736,
-          0.0741,
-          0.0745,
-          0.0216,
-          0.0223,
-          0.0135,
-          0.0141,
-          0.014,
-          0.0218,
-          0.0224,
-          0.0165,
-          0.0239,
-          0.028,
-          0.0255,
-          0.0386,
-          0.0407,
-          0.0324,
-          0.0353,
-          0.0388,
-          0.0364,
-          0.0349,
-          0.0394,
-          0.04,
-          0.0377,
-          0.0301,
-          0.0245,
-          0.0146,
-          0.0189,
-          0.0169,
-          0.0432,
-          0.0421,
-          0.0421,
-          0.0371,
-          0.0297,
-          0.0155,
-          0.0166,
-          0.0478,
-          0.0478,
-          0.0486
-        ],
-        "note": "Empirical conditioning on the current volatility regime (20-day vol in the low tercile of the past year; 109 comparable periods). Sparkline: 5-day realized vol, 60 days.",
-        "asof": "2026-10-31T00:00:00.000Z"
-      },
-      "frozen": {
-        "med": 0.03700577565296787
-      },
-      "status": "hit",
-      "actual": "realized 5-day vol 8.0% vs median 3.7%",
-      "resolved_at": "2026-11-05T20:04:55.759Z",
-      "brier": 0.3136
     }
   ]
 }
