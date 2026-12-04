@@ -3608,7 +3608,136 @@
         "forecastAbove": false
       },
       "status": "open"
+    },
+    {
+      "id": "tech-npm-react-2026-12-04",
+      "engine": "tech",
+      "target": "npm-react",
+      "claim": "React npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.813,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 12,
+        "obsRate": 0.75,
+        "delta": -0.037
+      },
+      "created": 1796417919116,
+      "deadline": 1797022719116,
+      "evidence": {
+        "series": [
+          169808988,
+          173828574,
+          175863919,
+          185781786,
+          192346199,
+          201689781,
+          218142744,
+          223881132,
+          196446186,
+          165208349,
+          244728980,
+          250126673,
+          253620155,
+          275243399,
+          262224777,
+          271342300
+        ],
+        "note": "Momentum conditioning: 41 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-03T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 260303751,
+        "forecastAbove": true
+      },
+      "status": "open"
+    },
+    {
+      "id": "tech-npm-typescript-2026-12-04",
+      "engine": "tech",
+      "target": "npm-typescript",
+      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.813,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 12,
+        "obsRate": 0.75,
+        "delta": -0.037
+      },
+      "created": 1796417919116,
+      "deadline": 1797022719116,
+      "evidence": {
+        "series": [
+          268107544,
+          275912226,
+          284151606,
+          296360314,
+          306482496,
+          325709062,
+          354808929,
+          368943753,
+          315702504,
+          265276949,
+          401223752,
+          413436863,
+          416642849,
+          450589660,
+          430313547,
+          447647662
+        ],
+        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-03T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 427745729.75,
+        "forecastAbove": true
+      },
+      "status": "open"
+    },
+    {
+      "id": "tech-npm-openai-2026-12-04",
+      "engine": "tech",
+      "target": "npm-openai",
+      "claim": "OpenAI npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.813,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 12,
+        "obsRate": 0.75,
+        "delta": -0.037
+      },
+      "created": 1796417919116,
+      "deadline": 1797022719116,
+      "evidence": {
+        "series": [
+          34332791,
+          37885763,
+          41139192,
+          42183040,
+          43319590,
+          43397532,
+          48664904,
+          51939253,
+          43587001,
+          36263766,
+          55491198,
+          56543040,
+          57897784,
+          61851531,
+          59684191,
+          64260708
+        ],
+        "note": "Momentum conditioning: 43 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-03T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 58994136.5,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-04T08:01:44.964Z"
+  "updated_at": "2026-12-04T20:58:39.116Z"
 }
