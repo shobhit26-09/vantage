@@ -3349,7 +3349,10 @@
       "frozen": {
         "med": 0.005984424840530796
       },
-      "status": "open"
+      "status": "hit",
+      "actual": "realized 5-day vol 0.7% vs median 0.6%",
+      "resolved_at": "2026-12-08T02:17:13.751Z",
+      "brier": 0.1109
     },
     {
       "id": "markets-btc-usd-2026-12-02",
@@ -3915,7 +3918,93 @@
         "med": 0.04749118054214178
       },
       "status": "open"
+    },
+    {
+      "id": "markets-usd-inr-2026-12-08",
+      "engine": "markets",
+      "target": "usd-inr",
+      "claim": "5-day realized volatility of USD/INR above its 1-year median",
+      "p": 0.656,
+      "p_raw": 0.578,
+      "adjust": {
+        "state": "learning",
+        "n": 22,
+        "obsRate": 0.727,
+        "delta": 0.078
+      },
+      "created": 1796696233751,
+      "deadline": 1797128233751,
+      "evidence": {
+        "series": [
+          0.0038,
+          0.0044,
+          0.0041,
+          0.0044,
+          0.0046,
+          0.0021,
+          0.0032,
+          0.0042,
+          0.0045,
+          0.0047,
+          0.0034,
+          0.0039,
+          0.0063,
+          0.0058,
+          0.0058,
+          0.0058,
+          0.0052,
+          0.0031,
+          0.0033,
+          0.0114,
+          0.0116,
+          0.0096,
+          0.0089,
+          0.0087,
+          0.0044,
+          0.0012,
+          0.0044,
+          0.0068,
+          0.007,
+          0.0074,
+          0.0075,
+          0.0036,
+          0.0026,
+          0.0049,
+          0.0038,
+          0.004,
+          0.0033,
+          0.0024,
+          0.0048,
+          0.0051,
+          0.0055,
+          0.0055,
+          0.008,
+          0.0054,
+          0.0068,
+          0.0083,
+          0.0081,
+          0.0061,
+          0.0056,
+          0.0082,
+          0.0076,
+          0.0096,
+          0.0108,
+          0.0111,
+          0.0133,
+          0.0137,
+          0.012,
+          0.0121,
+          0.0105,
+          0.0066
+        ],
+        "note": "Empirical conditioning on the current volatility regime (20-day vol in the high tercile of the past year; 102 comparable periods). Sparkline: 5-day realized vol, 60 days.",
+        "asof": "2026-12-07T00:00:00.000Z"
+      },
+      "frozen": {
+        "med": 0.006078000489951028
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-07T08:31:47.295Z"
+  "updated_at": "2026-12-08T02:17:13.751Z"
 }
