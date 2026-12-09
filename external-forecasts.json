@@ -140,6 +140,10 @@
         [
           1796696233751,
           0.2803
+        ],
+        [
+          1796816424013,
+          0.2803
         ]
       ],
       "p": 0.2803,
@@ -442,6 +446,10 @@
         [
           1796696233751,
           0.0102
+        ],
+        [
+          1796816424013,
+          0.0102
         ]
       ],
       "p": 0.0102,
@@ -582,6 +590,10 @@
         ],
         [
           1796696233751,
+          0.2741
+        ],
+        [
+          1796816424013,
           0.2741
         ]
       ],
@@ -873,6 +885,10 @@
         [
           1796696233751,
           0.0813
+        ],
+        [
+          1796816424013,
+          0.0813
         ]
       ],
       "p": 0.0813,
@@ -1026,6 +1042,10 @@
         [
           1796696233751,
           0.948
+        ],
+        [
+          1796816424013,
+          0.948
         ]
       ],
       "p": 0.948,
@@ -1037,17 +1057,6 @@
     }
   ],
   "resolved": [
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-07T21:58:47.727Z",
-      "crowd_brier": 0.0001
-    },
     {
       "id": "rP0gSkoCniNTeQmDagJU",
       "domain": "war",
@@ -1696,6 +1705,17 @@
       "first_p": 0.01,
       "first_t": "2026-12-08T18:45:04.102Z",
       "crowd_brier": 0.0001
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2026-12-09T11:40:24.013Z",
+      "crowd_brier": 0.0001
     }
   ],
   "crowd": {
@@ -1706,7 +1726,7 @@
     "brier": 0.0001,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2026-12-08T18:45:04.102Z",
+  "generated_at": "2026-12-09T11:40:24.013Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }
