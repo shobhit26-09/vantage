@@ -313,6 +313,10 @@
         [
           1796872732700,
           0.3236
+        ],
+        [
+          1797002552842,
+          0.3236
         ]
       ],
       "p": 0.3236,
@@ -764,6 +768,10 @@
         [
           1796872732700,
           0.97
+        ],
+        [
+          1797002552842,
+          0.97
         ]
       ],
       "p": 0.97,
@@ -1085,17 +1093,6 @@
     }
   ],
   "resolved": [
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-08T22:15:28.100Z",
-      "crowd_brier": 0.0001
-    },
     {
       "id": "rP0gSkoCniNTeQmDagJU",
       "domain": "war",
@@ -1744,6 +1741,17 @@
       "first_p": 0.01,
       "first_t": "2026-12-10T23:04:27.378Z",
       "crowd_brier": 0.0001
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2026-12-11T15:22:32.842Z",
+      "crowd_brier": 0.0001
     }
   ],
   "crowd": {
@@ -1754,7 +1762,7 @@
     "brier": 0.0001,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2026-12-10T23:04:27.378Z",
+  "generated_at": "2026-12-11T15:22:32.842Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }

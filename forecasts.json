@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T23:04:27.378Z",
+  "generated_at": "2026-12-11T15:22:32.842Z",
   "stats": {
-    "open": 15,
-    "resolved": 45,
+    "open": 14,
+    "resolved": 47,
     "hits": 35,
-    "hitRate": 0.778,
-    "brier": 0.2156
+    "hitRate": 0.745,
+    "brier": 0.2363
   },
   "learning": {
     "markets": {
@@ -25,11 +25,11 @@
       "state": "warming"
     },
     "geopolitics": {
-      "n": 8,
+      "n": 10,
       "hits": 7,
-      "hitRate": 0.875,
-      "brierMean": 0.1179,
-      "avgAbsDelta": 0.003,
+      "hitRate": 0.7,
+      "brierMean": 0.2348,
+      "avgAbsDelta": 0.009,
       "state": "warming"
     }
   },
@@ -422,92 +422,6 @@
       "status": "open"
     },
     {
-      "id": "geopolitics-ukraine-2026-12-03",
-      "engine": "geopolitics",
-      "target": "ukraine",
-      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
-      "p": 0.864,
-      "p_raw": 0.824,
-      "adjust": {
-        "state": "warming",
-        "n": 6,
-        "obsRate": 1,
-        "delta": 0.041
-      },
-      "created": 1796284061632,
-      "deadline": 1796888861632,
-      "evidence": {
-        "series": [
-          13467,
-          12711,
-          12909,
-          12386,
-          12118,
-          12274,
-          11795,
-          11198,
-          11063,
-          12211,
-          11595,
-          10880,
-          10087,
-          10502,
-          10477,
-          10221
-        ],
-        "note": "Momentum conditioning: 17 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-02T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 10486.5,
-        "forecastAbove": false
-      },
-      "status": "open"
-    },
-    {
-      "id": "geopolitics-gaza-2026-12-03",
-      "engine": "geopolitics",
-      "target": "gaza",
-      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
-      "p": 0.811,
-      "p_raw": 0.786,
-      "adjust": {
-        "state": "warming",
-        "n": 8,
-        "obsRate": 0.875,
-        "delta": 0.026
-      },
-      "created": 1796284061632,
-      "deadline": 1796888861632,
-      "evidence": {
-        "series": [
-          52843,
-          42016,
-          42407,
-          42464,
-          63669,
-          69440,
-          64959,
-          68052,
-          53392,
-          40260,
-          56590,
-          41410,
-          40302,
-          34873,
-          31823,
-          33185
-        ],
-        "note": "Momentum conditioning: 14 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-02T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 37102,
-        "forecastAbove": false
-      },
-      "status": "open"
-    },
-    {
       "id": "tech-npm-react-2026-12-04",
       "engine": "tech",
       "target": "npm-react",
@@ -893,9 +807,144 @@
         "med": 0.006078000489951028
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-11",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days above its 4-week average",
+      "p": 0.556,
+      "p_raw": 0.556,
+      "adjust": {
+        "state": "cold-start",
+        "n": 3,
+        "obsRate": null,
+        "delta": 0
+      },
+      "created": 1797002552842,
+      "deadline": 1797607352842,
+      "evidence": {
+        "series": [
+          41203,
+          41830,
+          44401,
+          69021,
+          65817,
+          64016,
+          71483,
+          47824,
+          40586,
+          57287,
+          39725,
+          40062,
+          35347,
+          30319,
+          34149,
+          46824
+        ],
+        "note": "Momentum conditioning: 9 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-10T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 34969.25,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
   "resolved": [
+    {
+      "id": "geopolitics-gaza-2026-12-03",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
+      "p": 0.811,
+      "p_raw": 0.786,
+      "adjust": {
+        "state": "warming",
+        "n": 8,
+        "obsRate": 0.875,
+        "delta": 0.026
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          52843,
+          42016,
+          42407,
+          42464,
+          63669,
+          69440,
+          64959,
+          68052,
+          53392,
+          40260,
+          56590,
+          41410,
+          40302,
+          34873,
+          31823,
+          33185
+        ],
+        "note": "Momentum conditioning: 14 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 37102,
+        "forecastAbove": false
+      },
+      "status": "miss",
+      "actual": "7-day total 46,824 vs 4-week average 37,102",
+      "resolved_at": "2026-12-11T15:22:32.842Z",
+      "brier": 0.6577
+    },
+    {
+      "id": "geopolitics-ukraine-2026-12-03",
+      "engine": "geopolitics",
+      "target": "ukraine",
+      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
+      "p": 0.864,
+      "p_raw": 0.824,
+      "adjust": {
+        "state": "warming",
+        "n": 6,
+        "obsRate": 1,
+        "delta": 0.041
+      },
+      "created": 1796284061632,
+      "deadline": 1796888861632,
+      "evidence": {
+        "series": [
+          13467,
+          12711,
+          12909,
+          12386,
+          12118,
+          12274,
+          11795,
+          11198,
+          11063,
+          12211,
+          11595,
+          10880,
+          10087,
+          10502,
+          10477,
+          10221
+        ],
+        "note": "Momentum conditioning: 17 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-02T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 10486.5,
+        "forecastAbove": false
+      },
+      "status": "miss",
+      "actual": "7-day total 11,545 vs 4-week average 10,487",
+      "resolved_at": "2026-12-11T15:22:32.842Z",
+      "brier": 0.7465
+    },
     {
       "id": "markets-eth-usd-2026-12-02",
       "engine": "markets",
@@ -3503,98 +3552,6 @@
       "actual": "7-day total 57,196,916 vs 4-week average 36,508,773",
       "resolved_at": "2026-11-08T06:16:57.921Z",
       "brier": 0.0237
-    },
-    {
-      "id": "tech-npm-typescript-2026-10-31",
-      "engine": "tech",
-      "target": "npm-typescript",
-      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.85,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "cold-start",
-        "n": 0,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1793466497761,
-      "deadline": 1794071297761,
-      "evidence": {
-        "series": [
-          218992255,
-          244837253,
-          254734498,
-          261781160,
-          224128544,
-          269176101,
-          274198210,
-          237953313,
-          203362610,
-          253972323,
-          328872768,
-          359034321,
-          306988910,
-          183991498,
-          200307047,
-          338182938
-        ],
-        "note": "Momentum conditioning: 38 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-10-30T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 262580444,
-        "forecastAbove": true
-      },
-      "status": "hit",
-      "actual": "7-day total 418,815,015 vs 4-week average 262,580,444",
-      "resolved_at": "2026-11-08T06:16:57.921Z",
-      "brier": 0.0225
-    },
-    {
-      "id": "tech-npm-react-2026-10-31",
-      "engine": "tech",
-      "target": "npm-react",
-      "claim": "React npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.811,
-      "p_raw": 0.811,
-      "adjust": {
-        "state": "cold-start",
-        "n": 0,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1793466497761,
-      "deadline": 1794071297761,
-      "evidence": {
-        "series": [
-          145580338,
-          162709618,
-          161654447,
-          163015546,
-          142914469,
-          169729845,
-          173164181,
-          147526641,
-          128119130,
-          159540728,
-          203949664,
-          220465466,
-          187492785,
-          115387152,
-          125921734,
-          206156300
-        ],
-        "note": "Momentum conditioning: 37 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-10-30T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 162316784.25,
-        "forecastAbove": true
-      },
-      "status": "hit",
-      "actual": "7-day total 253,346,854 vs 4-week average 162,316,784",
-      "resolved_at": "2026-11-08T06:16:57.921Z",
-      "brier": 0.0357
     }
   ]
 }
