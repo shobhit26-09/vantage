@@ -4240,7 +4240,50 @@
         "med": 0.047635428822595534
       },
       "status": "open"
+    },
+    {
+      "id": "tech-npm-openai-2026-12-13",
+      "engine": "tech",
+      "target": "npm-openai",
+      "claim": "OpenAI npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.743,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 15,
+        "obsRate": 0.6,
+        "delta": -0.107
+      },
+      "created": 1797136760206,
+      "deadline": 1797741560206,
+      "evidence": {
+        "series": [
+          38994397,
+          42043129,
+          42298604,
+          42719147,
+          44253028,
+          50351921,
+          51965384,
+          52513972,
+          54862780,
+          55463866,
+          57196916,
+          58529228,
+          62298513,
+          57770093,
+          67820570,
+          62603436
+        ],
+        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-12T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 61604601,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-12T09:45:00.158Z"
+  "updated_at": "2026-12-13T04:39:20.206Z"
 }
