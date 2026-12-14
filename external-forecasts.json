@@ -329,6 +329,10 @@
         [
           1797136760206,
           0.3236
+        ],
+        [
+          1797258525004,
+          0.3236
         ]
       ],
       "p": 0.3236,
@@ -650,167 +654,6 @@
       "volume": 24194,
       "close_time": "2033-01-01T20:59:00.000Z",
       "close_ms": 1988225940000,
-      "condition": null
-    },
-    {
-      "id": "6vw71lj8bi",
-      "domain": "tech",
-      "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
-      "url": "https://manifold.markets/AlanTuring/will-artificial-intelligence-solve",
-      "criteria": "[See pinned comment. Market Creator is gone.]\n\nBackground\n\nThe Millennium Prize Problems are seven legendary open questions in mathematics announced by the Clay Mathematics Institute (CMI) in year 2000, each carrying a US $1 million reward for the first correct solution. Grigori Perelman’s 2003 proof of the Poincaré Conjecture settled one of them, leaving six unsolved challenges:\n\nBirch and Swinnerton-Dyer Conjecture\n\nHodge Conjecture\n\nNavier–Stokes Existence and Smoothness\n\nP vs NP\n\nRiemann Hyp",
-      "first_p": 0.97,
-      "first_t": "2026-10-31T17:44:16.652Z",
-      "history": [
-        [
-          1793468656652,
-          0.97
-        ],
-        [
-          1793555891931,
-          0.97
-        ],
-        [
-          1793656001752,
-          0.97
-        ],
-        [
-          1793734576502,
-          0.9595
-        ],
-        [
-          1793821940770,
-          0.9595
-        ],
-        [
-          1793909095759,
-          0.9595
-        ],
-        [
-          1794031926570,
-          0.97
-        ],
-        [
-          1794118617921,
-          0.97
-        ],
-        [
-          1794207002743,
-          0.97
-        ],
-        [
-          1794295724387,
-          0.97
-        ],
-        [
-          1794426150536,
-          0.97
-        ],
-        [
-          1794513947989,
-          0.97
-        ],
-        [
-          1794638451518,
-          0.97
-        ],
-        [
-          1794725186583,
-          0.97
-        ],
-        [
-          1794867445185,
-          0.97
-        ],
-        [
-          1794987645366,
-          0.9651
-        ],
-        [
-          1795121181364,
-          0.9651
-        ],
-        [
-          1795245797673,
-          0.9651
-        ],
-        [
-          1795376987215,
-          0.9651
-        ],
-        [
-          1795478495761,
-          0.97
-        ],
-        [
-          1795596577808,
-          0.97
-        ],
-        [
-          1795682091682,
-          0.98
-        ],
-        [
-          1795729364452,
-          0.9553
-        ],
-        [
-          1795852890865,
-          0.9553
-        ],
-        [
-          1795984858316,
-          0.9553
-        ],
-        [
-          1796092342429,
-          0.97
-        ],
-        [
-          1796180366922,
-          0.97
-        ],
-        [
-          1796284061632,
-          0.97
-        ],
-        [
-          1796371304964,
-          0.97
-        ],
-        [
-          1796457611015,
-          0.98
-        ],
-        [
-          1796589739069,
-          0.98
-        ],
-        [
-          1796696233751,
-          0.9763
-        ],
-        [
-          1796755504102,
-          0.97
-        ],
-        [
-          1796872732700,
-          0.97
-        ],
-        [
-          1797002552842,
-          0.97
-        ],
-        [
-          1797136760206,
-          0.98
-        ]
-      ],
-      "p": 0.98,
-      "bettors": 378,
-      "volume": 227293,
-      "close_time": "2030-01-01T04:59:00.000Z",
-      "close_ms": 1893473940000,
       "condition": null
     },
     {
@@ -1141,28 +984,6 @@
     }
   ],
   "resolved": [
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-10T19:50:58.745Z",
-      "crowd_brier": 0.0001
-    },
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-11T06:42:55.112Z",
-      "crowd_brier": 0.0001
-    },
     {
       "id": "rP0gSkoCniNTeQmDagJU",
       "domain": "war",
@@ -1800,17 +1621,39 @@
       "first_p": 0.01,
       "first_t": "2026-12-13T21:55:01.698Z",
       "crowd_brier": 0.0001
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2026-12-14T14:28:45.004Z",
+      "crowd_brier": 0.0001
+    },
+    {
+      "id": "6vw71lj8bi",
+      "domain": "tech",
+      "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
+      "url": "https://manifold.markets/AlanTuring/will-artificial-intelligence-solve",
+      "outcome": "YES",
+      "resolution_time": "2026-12-14T05:24:00.163Z",
+      "first_p": 0.97,
+      "first_t": "2026-10-31T17:44:16.652Z",
+      "crowd_brier": 0.0009
     }
   ],
   "crowd": {
     "source": "Manifold Markets (play-money prediction market)",
-    "tracked": 7,
+    "tracked": 6,
     "resolved": 60,
     "hits": 60,
     "brier": 0.0001,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2026-12-13T21:55:01.698Z",
+  "generated_at": "2026-12-14T14:28:45.004Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }
