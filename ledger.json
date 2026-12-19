@@ -4070,7 +4070,10 @@
         "baseline": 34969.25,
         "forecastAbove": true
       },
-      "status": "open"
+      "status": "hit",
+      "actual": "7-day total 43,674 vs 4-week average 34,969",
+      "resolved_at": "2026-12-19T05:26:35.375Z",
+      "brier": 0.1971
     },
     {
       "id": "markets-btc-usd-2026-12-12",
@@ -4636,7 +4639,50 @@
         "med": 0.047635428822595534
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-19",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days above its 4-week average",
+      "p": 0.711,
+      "p_raw": 0.667,
+      "adjust": {
+        "state": "warming",
+        "n": 10,
+        "obsRate": 0.8,
+        "delta": 0.044
+      },
+      "created": 1797657995375,
+      "deadline": 1798262795375,
+      "evidence": {
+        "series": [
+          41296,
+          46503,
+          70617,
+          67291,
+          60528,
+          72616,
+          44948,
+          40923,
+          57489,
+          38956,
+          40053,
+          34334,
+          30189,
+          36349,
+          53972,
+          43674
+        ],
+        "note": "Momentum conditioning: 12 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-18T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 38711,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-18T22:09:51.117Z"
+  "updated_at": "2026-12-19T05:26:35.375Z"
 }

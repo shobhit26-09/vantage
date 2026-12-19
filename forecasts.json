@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T22:09:51.117Z",
+  "generated_at": "2026-12-19T05:26:35.375Z",
   "stats": {
     "open": 14,
-    "resolved": 55,
-    "hits": 40,
-    "hitRate": 0.727,
-    "brier": 0.248
+    "resolved": 56,
+    "hits": 41,
+    "hitRate": 0.732,
+    "brier": 0.2471
   },
   "learning": {
     "markets": {
@@ -25,11 +25,11 @@
       "state": "warming"
     },
     "geopolitics": {
-      "n": 10,
-      "hits": 7,
-      "hitRate": 0.7,
-      "brierMean": 0.2348,
-      "avgAbsDelta": 0.009,
+      "n": 11,
+      "hits": 8,
+      "hitRate": 0.727,
+      "brierMean": 0.2313,
+      "avgAbsDelta": 0.008,
       "state": "warming"
     }
   },
@@ -422,49 +422,6 @@
       "status": "open"
     },
     {
-      "id": "geopolitics-gaza-2026-12-11",
-      "engine": "geopolitics",
-      "target": "gaza",
-      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days above its 4-week average",
-      "p": 0.556,
-      "p_raw": 0.556,
-      "adjust": {
-        "state": "cold-start",
-        "n": 3,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1797002552842,
-      "deadline": 1797607352842,
-      "evidence": {
-        "series": [
-          41203,
-          41830,
-          44401,
-          69021,
-          65817,
-          64016,
-          71483,
-          47824,
-          40586,
-          57287,
-          39725,
-          40062,
-          35347,
-          30319,
-          34149,
-          46824
-        ],
-        "note": "Momentum conditioning: 9 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-10T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 34969.25,
-        "forecastAbove": true
-      },
-      "status": "open"
-    },
-    {
       "id": "tech-npm-openai-2026-12-13",
       "engine": "tech",
       "target": "npm-openai",
@@ -850,6 +807,49 @@
         "med": 0.047635428822595534
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-19",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days above its 4-week average",
+      "p": 0.711,
+      "p_raw": 0.667,
+      "adjust": {
+        "state": "warming",
+        "n": 10,
+        "obsRate": 0.8,
+        "delta": 0.044
+      },
+      "created": 1797657995375,
+      "deadline": 1798262795375,
+      "evidence": {
+        "series": [
+          41296,
+          46503,
+          70617,
+          67291,
+          60528,
+          72616,
+          44948,
+          40923,
+          57489,
+          38956,
+          40053,
+          34334,
+          30189,
+          36349,
+          53972,
+          43674
+        ],
+        "note": "Momentum conditioning: 12 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-18T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 38711,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
   "resolved": [
@@ -1030,6 +1030,52 @@
       "actual": "realized 5-day vol 6.5% vs median 3.7%",
       "resolved_at": "2026-12-17T13:25:41.596Z",
       "brier": 0.1069
+    },
+    {
+      "id": "geopolitics-gaza-2026-12-11",
+      "engine": "geopolitics",
+      "target": "gaza",
+      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days above its 4-week average",
+      "p": 0.556,
+      "p_raw": 0.556,
+      "adjust": {
+        "state": "cold-start",
+        "n": 3,
+        "obsRate": null,
+        "delta": 0
+      },
+      "created": 1797002552842,
+      "deadline": 1797607352842,
+      "evidence": {
+        "series": [
+          41203,
+          41830,
+          44401,
+          69021,
+          65817,
+          64016,
+          71483,
+          47824,
+          40586,
+          57287,
+          39725,
+          40062,
+          35347,
+          30319,
+          34149,
+          46824
+        ],
+        "note": "Momentum conditioning: 9 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-10T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 34969.25,
+        "forecastAbove": true
+      },
+      "status": "hit",
+      "actual": "7-day total 43,674 vs 4-week average 34,969",
+      "resolved_at": "2026-12-19T05:26:35.375Z",
+      "brier": 0.1971
     },
     {
       "id": "markets-usd-inr-2026-12-08",
@@ -3547,52 +3593,6 @@
       },
       "status": "hit",
       "actual": "7-day total 58,843,658 vs 4-week average 40,278,209",
-      "resolved_at": "2026-11-16T06:45:13.867Z",
-      "brier": 0.0225
-    },
-    {
-      "id": "tech-npm-typescript-2026-11-08",
-      "engine": "tech",
-      "target": "npm-typescript",
-      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.85,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "cold-start",
-        "n": 3,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1794118617921,
-      "deadline": 1794723417921,
-      "evidence": {
-        "series": [
-          244532402,
-          257651265,
-          260663609,
-          267447548,
-          269286177,
-          273429217,
-          292959038,
-          202104337,
-          257421250,
-          329357363,
-          362832169,
-          307381940,
-          251128683,
-          201631766,
-          398693740,
-          418815015
-        ],
-        "note": "Momentum conditioning: 39 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-07T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 289709032.25,
-        "forecastAbove": true
-      },
-      "status": "hit",
-      "actual": "7-day total 427,220,745 vs 4-week average 289,709,032",
       "resolved_at": "2026-11-16T06:45:13.867Z",
       "brier": 0.0225
     }
