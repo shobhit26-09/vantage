@@ -172,6 +172,10 @@
         [
           1797657995375,
           0.33
+        ],
+        [
+          1797770145745,
+          0.33
         ]
       ],
       "p": 0.33,
@@ -538,6 +542,10 @@
         [
           1797657995375,
           0.0043
+        ],
+        [
+          1797770145745,
+          0.0043
         ]
       ],
       "p": 0.0043,
@@ -711,6 +719,10 @@
         [
           1797657995375,
           0.29
+        ],
+        [
+          1797770145745,
+          0.29
         ]
       ],
       "p": 0.29,
@@ -883,6 +895,10 @@
         ],
         [
           1797657995375,
+          0.0813
+        ],
+        [
+          1797770145745,
           0.0813
         ]
       ],
@@ -1069,6 +1085,10 @@
         [
           1797657995375,
           0.948
+        ],
+        [
+          1797770145745,
+          0.948
         ]
       ],
       "p": 0.948,
@@ -1080,28 +1100,6 @@
     }
   ],
   "resolved": [
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-24T10:03:56.220Z",
-      "crowd_brier": 0.0001
-    },
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-11-24T22:35:12.417Z",
-      "crowd_brier": 0.0001
-    },
     {
       "id": "rP0gSkoCniNTeQmDagJU",
       "domain": "war",
@@ -1739,6 +1737,28 @@
       "first_p": 0.98,
       "first_t": "2026-12-20T05:16:46.727Z",
       "crowd_brier": 0.0004
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2026-12-20T12:35:45.745Z",
+      "crowd_brier": 0.0001
+    },
+    {
+      "id": "6vw71lj8bi",
+      "domain": "tech",
+      "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
+      "url": "https://manifold.markets/AlanTuring/will-artificial-intelligence-solve",
+      "outcome": "YES",
+      "resolution_time": "2026-12-14T05:24:00.163Z",
+      "first_p": 0.98,
+      "first_t": "2026-12-20T12:35:45.745Z",
+      "crowd_brier": 0.0004
     }
   ],
   "crowd": {
@@ -1749,7 +1769,7 @@
     "brier": 0.0002,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2026-12-20T05:16:46.727Z",
+  "generated_at": "2026-12-20T12:35:45.745Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }
