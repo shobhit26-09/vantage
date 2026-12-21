@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T21:44:59.631Z",
+  "generated_at": "2026-12-21T05:52:54.465Z",
   "stats": {
-    "open": 14,
-    "resolved": 56,
-    "hits": 41,
-    "hitRate": 0.732,
-    "brier": 0.2471
+    "open": 11,
+    "resolved": 59,
+    "hits": 43,
+    "hitRate": 0.729,
+    "brier": 0.2461
   },
   "learning": {
     "markets": {
@@ -17,11 +17,11 @@
       "state": "learning"
     },
     "tech": {
-      "n": 15,
-      "hits": 9,
-      "hitRate": 0.6,
-      "brierMean": 0.3059,
-      "avgAbsDelta": 0.024,
+      "n": 18,
+      "hits": 11,
+      "hitRate": 0.611,
+      "brierMean": 0.2929,
+      "avgAbsDelta": 0.038,
       "state": "warming"
     },
     "geopolitics": {
@@ -422,135 +422,6 @@
       "status": "open"
     },
     {
-      "id": "tech-npm-openai-2026-12-13",
-      "engine": "tech",
-      "target": "npm-openai",
-      "claim": "OpenAI npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.743,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "warming",
-        "n": 15,
-        "obsRate": 0.6,
-        "delta": -0.107
-      },
-      "created": 1797136760206,
-      "deadline": 1797741560206,
-      "evidence": {
-        "series": [
-          38994397,
-          42043129,
-          42298604,
-          42719147,
-          44253028,
-          50351921,
-          51965384,
-          52513972,
-          54862780,
-          55463866,
-          57196916,
-          58529228,
-          62298513,
-          57770093,
-          67820570,
-          62603436
-        ],
-        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-12T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 61604601,
-        "forecastAbove": true
-      },
-      "status": "open"
-    },
-    {
-      "id": "tech-npm-react-2026-12-13",
-      "engine": "tech",
-      "target": "npm-react",
-      "claim": "React npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.743,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "warming",
-        "n": 15,
-        "obsRate": 0.6,
-        "delta": -0.107
-      },
-      "created": 1797198901698,
-      "deadline": 1797803701698,
-      "evidence": {
-        "series": [
-          171637376,
-          181505595,
-          186081458,
-          194986177,
-          203498378,
-          222767611,
-          225965321,
-          238392361,
-          247244135,
-          242315626,
-          253346854,
-          258500204,
-          276200799,
-          252877364,
-          284774608,
-          292772599
-        ],
-        "note": "Momentum conditioning: 43 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-12T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 268088243.75,
-        "forecastAbove": true
-      },
-      "status": "open"
-    },
-    {
-      "id": "tech-npm-typescript-2026-12-13",
-      "engine": "tech",
-      "target": "npm-typescript",
-      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.743,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "warming",
-        "n": 15,
-        "obsRate": 0.6,
-        "delta": -0.107
-      },
-      "created": 1797198901698,
-      "deadline": 1797803701698,
-      "evidence": {
-        "series": [
-          273429217,
-          292959038,
-          295574962,
-          311506425,
-          329357363,
-          362832169,
-          371796822,
-          382795735,
-          402376737,
-          398693740,
-          418815015,
-          423856689,
-          451466556,
-          416002589,
-          470014011,
-          485396043
-        ],
-        "note": "Momentum conditioning: 45 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-12-12T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 440334961.25,
-        "forecastAbove": true
-      },
-      "status": "open"
-    },
-    {
       "id": "markets-usd-inr-2026-12-15",
       "engine": "markets",
       "target": "usd-inr",
@@ -853,6 +724,144 @@
     }
   ],
   "resolved": [
+    {
+      "id": "tech-npm-typescript-2026-12-13",
+      "engine": "tech",
+      "target": "npm-typescript",
+      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.743,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 15,
+        "obsRate": 0.6,
+        "delta": -0.107
+      },
+      "created": 1797198901698,
+      "deadline": 1797803701698,
+      "evidence": {
+        "series": [
+          273429217,
+          292959038,
+          295574962,
+          311506425,
+          329357363,
+          362832169,
+          371796822,
+          382795735,
+          402376737,
+          398693740,
+          418815015,
+          423856689,
+          451466556,
+          416002589,
+          470014011,
+          485396043
+        ],
+        "note": "Momentum conditioning: 45 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-12T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 440334961.25,
+        "forecastAbove": true
+      },
+      "status": "hit",
+      "actual": "7-day total 448,599,041 vs 4-week average 440,334,961",
+      "resolved_at": "2026-12-21T05:52:54.465Z",
+      "brier": 0.066
+    },
+    {
+      "id": "tech-npm-react-2026-12-13",
+      "engine": "tech",
+      "target": "npm-react",
+      "claim": "React npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.743,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 15,
+        "obsRate": 0.6,
+        "delta": -0.107
+      },
+      "created": 1797198901698,
+      "deadline": 1797803701698,
+      "evidence": {
+        "series": [
+          171637376,
+          181505595,
+          186081458,
+          194986177,
+          203498378,
+          222767611,
+          225965321,
+          238392361,
+          247244135,
+          242315626,
+          253346854,
+          258500204,
+          276200799,
+          252877364,
+          284774608,
+          292772599
+        ],
+        "note": "Momentum conditioning: 43 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-12T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 268088243.75,
+        "forecastAbove": true
+      },
+      "status": "hit",
+      "actual": "7-day total 269,128,178 vs 4-week average 268,088,244",
+      "resolved_at": "2026-12-21T05:52:54.465Z",
+      "brier": 0.066
+    },
+    {
+      "id": "tech-npm-openai-2026-12-13",
+      "engine": "tech",
+      "target": "npm-openai",
+      "claim": "OpenAI npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.743,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "warming",
+        "n": 15,
+        "obsRate": 0.6,
+        "delta": -0.107
+      },
+      "created": 1797136760206,
+      "deadline": 1797741560206,
+      "evidence": {
+        "series": [
+          38994397,
+          42043129,
+          42298604,
+          42719147,
+          44253028,
+          50351921,
+          51965384,
+          52513972,
+          54862780,
+          55463866,
+          57196916,
+          58529228,
+          62298513,
+          57770093,
+          67820570,
+          62603436
+        ],
+        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-12T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 61604601,
+        "forecastAbove": true
+      },
+      "status": "miss",
+      "actual": "7-day total 60,916,925 vs 4-week average 61,604,601",
+      "resolved_at": "2026-12-21T05:52:54.465Z",
+      "brier": 0.552
+    },
     {
       "id": "markets-eth-usd-2026-12-12",
       "engine": "markets",
@@ -3457,144 +3466,6 @@
       "actual": "realized 5-day vol 7.0% vs median 3.7%",
       "resolved_at": "2026-11-16T06:45:13.867Z",
       "brier": 0.149
-    },
-    {
-      "id": "geopolitics-gaza-2026-11-09",
-      "engine": "geopolitics",
-      "target": "gaza",
-      "claim": "Wikipedia views of 'Gaza war' weekly views over the next 7 days below its 4-week average",
-      "p": 0.727,
-      "p_raw": 0.727,
-      "adjust": {
-        "state": "cold-start",
-        "n": 2,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1794263374004,
-      "deadline": 1794868174004,
-      "evidence": {
-        "series": [
-          52982,
-          57479,
-          61408,
-          51847,
-          44676,
-          42207,
-          40376,
-          50906,
-          76014,
-          63781,
-          59608,
-          70532,
-          42300,
-          42091,
-          55673,
-          41099
-        ],
-        "note": "Momentum conditioning: 11 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-08T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 52649,
-        "forecastAbove": false
-      },
-      "status": "hit",
-      "actual": "7-day total 35,226 vs 4-week average 52,649",
-      "resolved_at": "2026-11-17T08:06:02.586Z",
-      "brier": 0.0745
-    },
-    {
-      "id": "geopolitics-ukraine-2026-11-09",
-      "engine": "geopolitics",
-      "target": "ukraine",
-      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days below its 4-week average",
-      "p": 0.733,
-      "p_raw": 0.733,
-      "adjust": {
-        "state": "cold-start",
-        "n": 2,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1794263374004,
-      "deadline": 1794868174004,
-      "evidence": {
-        "series": [
-          12979,
-          13112,
-          13105,
-          11856,
-          13757,
-          13259,
-          12353,
-          12019,
-          12365,
-          11888,
-          11632,
-          10900,
-          11591,
-          12505,
-          10903,
-          10205
-        ],
-        "note": "Momentum conditioning: 15 comparable weeks in the past year; current week is below the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-08T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 11474.75,
-        "forecastAbove": false
-      },
-      "status": "hit",
-      "actual": "7-day total 10,604 vs 4-week average 11,475",
-      "resolved_at": "2026-11-17T08:06:02.586Z",
-      "brier": 0.0713
-    },
-    {
-      "id": "tech-npm-openai-2026-11-08",
-      "engine": "tech",
-      "target": "npm-openai",
-      "claim": "OpenAI npm weekly downloads over the next 7 days above its 4-week average",
-      "p": 0.85,
-      "p_raw": 0.85,
-      "adjust": {
-        "state": "cold-start",
-        "n": 3,
-        "obsRate": null,
-        "delta": 0
-      },
-      "created": 1794118617921,
-      "deadline": 1794723417921,
-      "evidence": {
-        "series": [
-          30504080,
-          32375676,
-          32126877,
-          34374836,
-          34489444,
-          38994397,
-          42043129,
-          29436831,
-          35428802,
-          44253028,
-          50351921,
-          43233974,
-          34655776,
-          27759219,
-          55463866,
-          57196916
-        ],
-        "note": "Momentum conditioning: 39 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
-        "asof": "2026-11-07T00:00:00.000Z"
-      },
-      "frozen": {
-        "baseline": 40278208.75,
-        "forecastAbove": true
-      },
-      "status": "hit",
-      "actual": "7-day total 58,843,658 vs 4-week average 40,278,209",
-      "resolved_at": "2026-11-16T06:45:13.867Z",
-      "brier": 0.0225
     }
   ]
 }
