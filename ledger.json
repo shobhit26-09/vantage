@@ -5363,7 +5363,93 @@
         "med": 0.047225811002259276
       },
       "status": "open"
+    },
+    {
+      "id": "tech-npm-react-2026-12-29",
+      "engine": "tech",
+      "target": "npm-react",
+      "claim": "React npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.683,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "learning",
+        "n": 21,
+        "obsRate": 0.524,
+        "delta": -0.167
+      },
+      "created": 1798574891133,
+      "deadline": 1799179691133,
+      "evidence": {
+        "series": [
+          191752089,
+          196409190,
+          207637325,
+          223647510,
+          226049981,
+          242990569,
+          247755803,
+          244554752,
+          252214826,
+          264981619,
+          274654160,
+          252477519,
+          291185175,
+          295477741,
+          294549902,
+          295045991
+        ],
+        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-28T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 283422584.25,
+        "forecastAbove": true
+      },
+      "status": "open"
+    },
+    {
+      "id": "tech-npm-typescript-2026-12-29",
+      "engine": "tech",
+      "target": "npm-typescript",
+      "claim": "TypeScript npm weekly downloads over the next 7 days above its 4-week average",
+      "p": 0.683,
+      "p_raw": 0.85,
+      "adjust": {
+        "state": "learning",
+        "n": 21,
+        "obsRate": 0.524,
+        "delta": -0.167
+      },
+      "created": 1798574891133,
+      "deadline": 1799179691133,
+      "evidence": {
+        "series": [
+          304441762,
+          313955677,
+          338656146,
+          365010497,
+          371430284,
+          391287310,
+          403036194,
+          402640248,
+          417015344,
+          433588805,
+          449380935,
+          416637331,
+          480139770,
+          489073567,
+          487400048,
+          477058750
+        ],
+        "note": "Momentum conditioning: 44 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-28T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 468312679,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-29T07:22:46.082Z"
+  "updated_at": "2026-12-29T20:08:11.133Z"
 }
