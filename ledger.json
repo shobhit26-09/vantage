@@ -4745,7 +4745,10 @@
         "baseline": 277405293.75,
         "forecastAbove": true
       },
-      "status": "open"
+      "status": "miss",
+      "actual": "7-day total 250,225,366 vs 4-week average 277,405,294",
+      "resolved_at": "2026-12-29T07:22:46.082Z",
+      "brier": 0.5432
     },
     {
       "id": "tech-npm-typescript-2026-12-21",
@@ -4788,7 +4791,10 @@
         "baseline": 456933248,
         "forecastAbove": true
       },
-      "status": "open"
+      "status": "miss",
+      "actual": "7-day total 404,735,953 vs 4-week average 456,933,248",
+      "resolved_at": "2026-12-29T07:22:46.082Z",
+      "brier": 0.5432
     },
     {
       "id": "tech-npm-openai-2026-12-21",
@@ -4831,7 +4837,10 @@
         "baseline": 64595868.75,
         "forecastAbove": true
       },
-      "status": "open"
+      "status": "miss",
+      "actual": "7-day total 52,516,315 vs 4-week average 64,595,869",
+      "resolved_at": "2026-12-29T07:22:46.082Z",
+      "brier": 0.5432
     },
     {
       "id": "markets-usd-inr-2026-12-22",
@@ -5356,5 +5365,5 @@
       "status": "open"
     }
   ],
-  "updated_at": "2026-12-28T22:41:13.826Z"
+  "updated_at": "2026-12-29T07:22:46.082Z"
 }
