@@ -5147,7 +5147,10 @@
         "baseline": 11039.5,
         "forecastAbove": true
       },
-      "status": "open"
+      "status": "hit",
+      "actual": "7-day total 13,878 vs 4-week average 11,040",
+      "resolved_at": "2026-12-30T06:47:56.696Z",
+      "brier": 0.0924
     },
     {
       "id": "geopolitics-gaza-2026-12-27",
@@ -5449,7 +5452,50 @@
         "forecastAbove": true
       },
       "status": "open"
+    },
+    {
+      "id": "geopolitics-ukraine-2026-12-30",
+      "engine": "geopolitics",
+      "target": "ukraine",
+      "claim": "Wikipedia views of 'Russian invasion of Ukraine' weekly views over the next 7 days above its 4-week average",
+      "p": 0.683,
+      "p_raw": 0.625,
+      "adjust": {
+        "state": "warming",
+        "n": 10,
+        "obsRate": 0.8,
+        "delta": 0.058
+      },
+      "created": 1798613276696,
+      "deadline": 1799218076696,
+      "evidence": {
+        "series": [
+          12081,
+          12435,
+          11707,
+          11330,
+          10854,
+          11872,
+          12215,
+          11016,
+          9838,
+          10713,
+          10402,
+          10091,
+          11561,
+          12207,
+          11910,
+          13878
+        ],
+        "note": "Momentum conditioning: 8 comparable weeks in the past year; current week is above the 4-week average. Sparkline: weekly totals, 16 weeks.",
+        "asof": "2026-12-29T00:00:00.000Z"
+      },
+      "frozen": {
+        "baseline": 11442.25,
+        "forecastAbove": true
+      },
+      "status": "open"
     }
   ],
-  "updated_at": "2026-12-29T20:08:11.133Z"
+  "updated_at": "2026-12-30T06:47:56.696Z"
 }
