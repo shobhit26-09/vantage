@@ -216,11 +216,15 @@
         [
           1798747107481,
           0.34
+        ],
+        [
+          1798833628602,
+          0.3422
         ]
       ],
-      "p": 0.34,
-      "bettors": 1053,
-      "volume": 639833,
+      "p": 0.3422,
+      "bettors": 1054,
+      "volume": 639893,
       "close_time": "2030-01-01T04:59:00.000Z",
       "close_ms": 1893473940000,
       "condition": null
@@ -445,226 +449,17 @@
         [
           1798747107481,
           0.3275
+        ],
+        [
+          1798833628602,
+          0.2704
         ]
       ],
-      "p": 0.3275,
-      "bettors": 370,
-      "volume": 113117,
+      "p": 0.2704,
+      "bettors": 371,
+      "volume": 113436,
       "close_time": "2028-01-01T04:59:00.000Z",
       "close_ms": 1830315540000,
-      "condition": null
-    },
-    {
-      "id": "tt0Uy260hp",
-      "domain": "geopolitics",
-      "question": "Will Iran's regime fall in 2026?",
-      "url": "https://manifold.markets/Plant/will-irans-regime-fall-in-2026",
-      "criteria": "This market will resolve to “Yes” if, by December 31, 2026 at 11:59 PM Pacific Time (PT), the Islamic Republic of Iran is no longer the governing regime of Iran.\n\nThis includes scenarios in which the regime is overthrown, collapses, or otherwise ceases to govern, and a fundamentally different system replaces it. Qualifying scenarios may include:\n\nRevolution\n\nCivil war\n\nMilitary coup\n\nVoluntary abdication of power\n\nEstablishment of a new constitutional order, provisional government, or revolution",
-      "first_p": 0.0397,
-      "first_t": "2026-10-31T17:44:16.652Z",
-      "history": [
-        [
-          1793468656652,
-          0.0397
-        ],
-        [
-          1793555891931,
-          0.0394
-        ],
-        [
-          1793656001752,
-          0.04
-        ],
-        [
-          1793774416516,
-          0.039
-        ],
-        [
-          1793861952813,
-          0.0299
-        ],
-        [
-          1793993429202,
-          0.0264
-        ],
-        [
-          1794088727727,
-          0.0269
-        ],
-        [
-          1794176128100,
-          0.0268
-        ],
-        [
-          1794263374004,
-          0.0254
-        ],
-        [
-          1794379375112,
-          0.0255
-        ],
-        [
-          1794468228973,
-          0.0254
-        ],
-        [
-          1794599470042,
-          0.0254
-        ],
-        [
-          1794695764792,
-          0.0255
-        ],
-        [
-          1794811513867,
-          0.0255
-        ],
-        [
-          1794902762586,
-          0.0251
-        ],
-        [
-          1795034455932,
-          0.0252
-        ],
-        [
-          1795121181364,
-          0.0252
-        ],
-        [
-          1795245797673,
-          0.0249
-        ],
-        [
-          1795376987215,
-          0.0249
-        ],
-        [
-          1795478495761,
-          0.0249
-        ],
-        [
-          1795596577808,
-          0.025
-        ],
-        [
-          1795729364452,
-          0.0251
-        ],
-        [
-          1795852890865,
-          0.0251
-        ],
-        [
-          1795984858316,
-          0.0251
-        ],
-        [
-          1796092342429,
-          0.0251
-        ],
-        [
-          1796180366922,
-          0.0251
-        ],
-        [
-          1796284061632,
-          0.0165
-        ],
-        [
-          1796371304964,
-          0.0172
-        ],
-        [
-          1796503257909,
-          0.0106
-        ],
-        [
-          1796589739069,
-          0.01
-        ],
-        [
-          1796696233751,
-          0.0102
-        ],
-        [
-          1796816424013,
-          0.0102
-        ],
-        [
-          1796943867378,
-          0.0073
-        ],
-        [
-          1797068700158,
-          0.0074
-        ],
-        [
-          1797198901698,
-          0.0075
-        ],
-        [
-          1797343709891,
-          0.0042
-        ],
-        [
-          1797455611312,
-          0.004
-        ],
-        [
-          1797545651131,
-          0.0045
-        ],
-        [
-          1797657995375,
-          0.0043
-        ],
-        [
-          1797770145745,
-          0.0043
-        ],
-        [
-          1797867909219,
-          0.005
-        ],
-        [
-          1797981432971,
-          0.0044
-        ],
-        [
-          1798093326484,
-          0.0044
-        ],
-        [
-          1798179852069,
-          0.0044
-        ],
-        [
-          1798291518626,
-          0.0042
-        ],
-        [
-          1798378585467,
-          0.0042
-        ],
-        [
-          1798497673826,
-          0.0041
-        ],
-        [
-          1798613276696,
-          0.0031
-        ],
-        [
-          1798747107481,
-          0.0031
-        ]
-      ],
-      "p": 0.0031,
-      "bettors": 2004,
-      "volume": 3390387,
-      "close_time": "2026-12-31T23:59:00.000Z",
-      "close_ms": 1798761540000,
       "condition": null
     },
     {
@@ -870,6 +665,10 @@
         ],
         [
           1798747107481,
+          0.29
+        ],
+        [
+          1798833628602,
           0.29
         ]
       ],
@@ -1083,6 +882,10 @@
         ],
         [
           1798747107481,
+          0.0813
+        ],
+        [
+          1798833628602,
           0.0813
         ]
       ],
@@ -1309,6 +1112,10 @@
         [
           1798747107481,
           0.948
+        ],
+        [
+          1798833628602,
+          0.948
         ]
       ],
       "p": 0.948,
@@ -1321,39 +1128,6 @@
   ],
   "resolved": [
     {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-12-20T05:16:46.727Z",
-      "crowd_brier": 0.0001
-    },
-    {
-      "id": "6vw71lj8bi",
-      "domain": "tech",
-      "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
-      "url": "https://manifold.markets/AlanTuring/will-artificial-intelligence-solve",
-      "outcome": "YES",
-      "resolution_time": "2026-12-14T05:24:00.163Z",
-      "first_p": 0.98,
-      "first_t": "2026-12-20T05:16:46.727Z",
-      "crowd_brier": 0.0004
-    },
-    {
-      "id": "rP0gSkoCniNTeQmDagJU",
-      "domain": "war",
-      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
-      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
-      "outcome": "NO",
-      "resolution_time": "2026-11-04T13:59:40.943Z",
-      "first_p": 0.01,
-      "first_t": "2026-12-20T12:35:45.745Z",
-      "crowd_brier": 0.0001
-    },
-    {
       "id": "6vw71lj8bi",
       "domain": "tech",
       "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
@@ -1978,18 +1752,51 @@
       "resolution_time": "2026-12-14T05:24:00.163Z",
       "first_p": 0.98,
       "first_t": "2027-01-01T07:13:05.827Z",
+      "crowd_brier": 0.0004
+    },
+    {
+      "id": "rP0gSkoCniNTeQmDagJU",
+      "domain": "war",
+      "question": "If Trump is elected, will there be a ceasefire in Ukraine before the 2026 midterms?",
+      "url": "https://manifold.markets/Arky/if-trump-is-elected-will-there-be-a-40ca39e5dcec",
+      "outcome": "NO",
+      "resolution_time": "2026-11-04T13:59:40.943Z",
+      "first_p": 0.01,
+      "first_t": "2027-01-01T20:00:28.602Z",
+      "crowd_brier": 0.0001
+    },
+    {
+      "id": "tt0Uy260hp",
+      "domain": "geopolitics",
+      "question": "Will Iran's regime fall in 2026?",
+      "url": "https://manifold.markets/Plant/will-irans-regime-fall-in-2026",
+      "outcome": "NO",
+      "resolution_time": "2027-01-01T08:59:39.053Z",
+      "first_p": 0.0397,
+      "first_t": "2026-10-31T17:44:16.652Z",
+      "crowd_brier": 0.0016
+    },
+    {
+      "id": "6vw71lj8bi",
+      "domain": "tech",
+      "question": "Will Artificial Intelligence solve a Millennium Prize Problem before 2030?",
+      "url": "https://manifold.markets/AlanTuring/will-artificial-intelligence-solve",
+      "outcome": "YES",
+      "resolution_time": "2026-12-14T05:24:00.163Z",
+      "first_p": 0.98,
+      "first_t": "2027-01-01T20:00:28.602Z",
       "crowd_brier": 0.0004
     }
   ],
   "crowd": {
     "source": "Manifold Markets (play-money prediction market)",
-    "tracked": 6,
+    "tracked": 5,
     "resolved": 60,
     "hits": 60,
-    "brier": 0.0002,
+    "brier": 0.0003,
     "note": "Crowd probabilities at first tracking vs final market resolution. External context only: never counted in Vantage's own hit rate, Brier score or learning."
   },
-  "generated_at": "2027-01-01T07:13:05.827Z",
+  "generated_at": "2027-01-01T20:00:28.602Z",
   "note": "External crowd forecasts via Manifold's public API. Each card shows the crowd's live probability, participant count, volume, close time and the creator's resolution criteria, with a source link. Vantage does not originate these forecasts.",
   "close_note": "close_time is when trading stops, not when the question is decided. A market is scored only after its creator posts the official YES/NO/N-A resolution, which can come later."
 }
